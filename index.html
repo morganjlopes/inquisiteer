@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="centered">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Inquisiteer</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A pocket-sized deck of conversation cards. 156 questions across 52 categories.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top" aria-label="The Inquisiteer, back to top"><img src="img/mascot.webp" alt="" width="56" height="50"><span><em>the</em> INQUISITEER</span></a>
+  <a class="buy-pill" href="#buy">Buy · $19</a>
+</header>
+
+<main id="top">
+  <section class="stage" data-stage aria-label="The deck">
+    <div class="pin">
+      <div class="copy" data-copy>
+        <h1><span>Small talk,</span> <span>shuffled.</span></h1>
+        <p>156 questions across 52 categories. Pull one out at dinner and see where it goes.</p>
+        <a class="btn btn--red" href="#buy">Buy the deck, $19</a>
+      </div>
+
+      <div class="count" data-count>
+        <p class="count__big"><span data-num>156</span> questions</p>
+        <p class="count__sub">52 cards. One pocket-sized box.</p>
+      </div>
+
+      <div class="pour" data-pour aria-hidden="true">
+        <svg class="pour__wave pour__wave--back" viewBox="0 0 2400 60" preserveAspectRatio="none"><path data-wave /></svg>
+        <svg class="pour__wave" viewBox="0 0 2400 60" preserveAspectRatio="none"><path data-wave /></svg>
+        <div class="pour__body"></div>
+      </div>
+
+      <div class="scene" data-scene aria-hidden="true"></div>
+      <button class="box-hit" type="button" data-box-hit>Open the box</button>
+
+      <ol class="steps" data-steps>
+        <li><h2>Sip</h2><p class="steps__q">Where is the most unusual place you’ve fallen asleep?</p><p class="steps__n">An easy one to get the table going.</p></li>
+        <li><h2>Savor</h2><p class="steps__q">What is your most frequent recurring dream?</p><p class="steps__n">Take a second with this one.</p></li>
+        <li><h2>Spill</h2><p class="steps__q">What fear keeps you up at night?</p><p class="steps__n">Now you’re really talking.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="play" id="play">
+    <div class="wrap play__grid">
+      <div class="play__copy">
+        <h2>Go on, pull a card.</h2>
+        <p>Every card is a topic with three questions that go a little deeper each time. You choose how deep to go.</p>
+        <div class="play__actions">
+          <button class="btn btn--red" type="button" data-pull>Pull a card</button>
+          <button class="btn btn--plain" type="button" data-shuffle disabled>Shuffle them back</button>
+        </div>
+        <p class="sr-only" aria-live="polite" data-live></p>
+      </div>
+      <div>
+        <div class="table" data-table></div>
+        <p class="swipe-hint">Swipe right to flip a card, left to put it back.</p>
+      </div>
+    </div>
+    <div class="wrap topics">
+      <h2>52 categories. Something for every table.</h2>
+      <p class="topics__hint">Tap a colored one to pull that card. The rest are waiting in the box.</p>
+      <ul class="pills" data-pills></ul>
+    </div>
+  </section>
+
+  <section class="buy" id="buy">
+    <div class="wrap buy__grid">
+      <div class="gallery">
+        <img class="gallery__main" data-main src="img/spread.webp" alt="Eight cards laid out around the Inquisiteer box" width="1040" height="1387">
+        <div class="gallery__thumbs" role="group" aria-label="Product photos">
+          <button type="button" aria-pressed="true" data-alt="Eight cards laid out around the Inquisiteer box"><img src="img/spread.webp" alt="Cards around the box" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-alt="Cards from the deck spread across a table"><img src="img/table.webp" alt="Cards on a table" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-alt="The front of the Inquisiteer box"><img src="img/front.webp" alt="Front of the box" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-alt="The Inquisiteer box standing on a shelf"><img src="img/shelf.webp" alt="Box on a shelf" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-alt="The Inquisiteer box at an angle"><img src="img/angle.webp" alt="Box at an angle" loading="lazy"></button>
+        </div>
+      </div>
+      <div>
+        <h2 class="price">$19</h2>
+        <p class="desc">52 cards, 156 questions, one pocket-sized box.</p>
+        <!-- Swap for the existing quantity + /api/checkout form when this moves into the Astro site. -->
+        <a class="btn btn--yellow" href="https://inquisiteer.pages.dev/#buy">Buy the deck</a>
+        <p class="note">Free US shipping. Ships within 3 business days. Makes a great hostess gift.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <p class="foot__brand"><em>the</em> INQUISITEER</p>
+    <p>Questions? <a href="mailto:ljbaker315@gmail.com">ljbaker315@gmail.com</a></p>
+    <p>© 2026 The Inquisiteer</p>
+  </div>
+</footer>
+<script src="deck.js"></script>
+<script src="stage.js"></script>
+<script src="play.js"></script>
+</body>
+</html>
